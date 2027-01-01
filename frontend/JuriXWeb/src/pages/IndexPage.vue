@@ -1,19 +1,18 @@
 <template>
   <q-page class="flex flex-center">
-    <div class="column items-center">
-      <img
-        alt="Quasar logo"
-        src="~@/assets/quasar-logo-vertical.svg"
-        style="width: 200px; height: 200px"
-      />
+    <div class="q-gutter-sm">
+      <!-- Main Layout -->
+      <q-btn label="Naslovnica" to="/" exact />
+      <q-btn label="O nama" to="/onama" />
+      <q-btn label="Cjenik" to="/cjenik" />
+      <q-btn label="Eventi" to="/eventi" />
+      <q-btn label="Kontakt" to="/kontakt" />
+      <q-btn label="Rezervacija" to="/rez" />
 
-      <q-btn
-        class="q-mt-md"
-        color="primary"
-        to="/second"
-        label="Go to Second Page"
-        no-caps
-      />
+      <!-- Auth Layout -->
+      <q-btn label="Prijava" to="/auth/auth_login" color="primary" />
+      <q-btn label="Registracija" to="/auth/auth_register" color="primary" />
+      <q-btn label="Profil" to="/auth/auth_profil" color="primary" />
     </div>
   </q-page>
 </template>
